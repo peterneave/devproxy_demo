@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Contoso",
+        "address": "4567 Main St Buffalo, NY 98052"
+    },
+    {
+        "id": 2,
+        "name": "Fabrikam",
+        "address": "4567 Main St Buffalo, NY 98052"
+    }
+]

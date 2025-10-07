@@ -1,0 +1,26 @@
+@base = https://api.contoso.com
+
+###
+
+GET {{base}}/v1/customers HTTP/1.1
+
+###
+# @prompt customer-id Which customer ID?
+
+GET {{base}}/v1/customers/{{customer-id}} HTTP/1.1
+
+###
+
+POST {{base}}/v1/customers HTTP/1.1
+Content-Type: application/json
+
+{
+    "id": 3,
+    "name": "Other",
+    "address": "New Address"
+}
+
+###
+@customer-id = 3
+
+DELETE {{base}}/v1/customers/{{customer-id}} HTTP/1.1
